@@ -237,9 +237,10 @@ scaleHintLayer.addTo(mymap);
 // }
 // scaleControlLayer.addTo(mymap);
 
-var Light = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
-	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
-	subdomains: 'abcd',
+// CARTO's tiles need an API key as of 2026, so use OpenStreetMap's tiles, muted in style.css
+var Light = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+	className: 'muted-tiles',
 	maxZoom: 19
 }).addTo(mymap);
 var markerLayer = L.layerGroup()

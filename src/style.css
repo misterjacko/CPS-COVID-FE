@@ -11,3 +11,8 @@ body {
 }
 
 /* #mapid { height: 600px; } */
+
+/* Tone down the base map so the case dots stand out */
+.muted-tiles {
+  filter: grayscale(1) contrast(0.7) brightness(1.2);
+}

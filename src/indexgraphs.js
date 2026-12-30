@@ -172,7 +172,7 @@ d3.csv("./data/CPStotals.csv",
 
 
         // add district summary data:
-        var formatDate = d3.timeFormat("%a %b %-d");
+        var formatDate = d3.timeFormat("%b %-d, %Y");
 
         // Yesterday's cases 
         yesterdayCases = data[data.length - 1].daily;
